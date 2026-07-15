@@ -18,6 +18,15 @@ public class Routes {
 	
 	//store module
 	
+	public static String store_base_url = "https://petstore.swagger.io/v2/store";
+	
+	//https://petstore.swagger.io/v2/store/order/4
+	
+	public static String store_post_url = "https://petstore.swagger.io/v2/store/order";
+	public static String store_get_url = store_base_url + "/order/{orderId}";
+	public static String store_delete_url = store_base_url + "/order/{orderId}";
+	
+	
 	
 	//here we will put all endpoints of store module
 
